@@ -34,7 +34,7 @@ int main() {
 
     do {
 
-        printf("\n===== SISTEMA DE PRODUCCION =====\n");
+        printf("\n SISTEMA DE PRODUCCION \n");
         printf("1. Ingresar productos\n");
         printf("2. Mostrar productos\n");
         printf("3. Editar producto\n");
@@ -77,7 +77,7 @@ int main() {
                     printf("\nNo existen productos registrados.\n");
                 } else {
 
-                    printf("\n===== LISTA DE PRODUCTOS =====\n");
+                    printf("\n LISTA DE PRODUCTOS \n");
 
                     for(i = 0; i < totalProductos; i++) {
 
@@ -180,7 +180,7 @@ int main() {
                 printf("Ingrese recursos disponibles: ");
                 scanf("%f", &recursosDisponibles);
 
-                printf("\n===== RESULTADOS =====\n");
+                printf("\n RESULTADOS \n");
                 printf("Tiempo total requerido: %.2f\n", tiempoTotal);
                 printf("Recursos totales requeridos: %.2f\n", recursosTotales);
 
