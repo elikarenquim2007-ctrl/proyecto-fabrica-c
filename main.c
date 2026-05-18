@@ -212,3 +212,71 @@ int main() {
 
     return 0;
 }
+CodigoAlternativo 
+#include <stdio.h>
+
+int main() {
+
+    // Variables
+    char nombreProducto[50];
+
+    int cantidadDemandada;
+
+    float tiempoFabricacion;
+    float recursosNecesarios;
+
+    float tiempoTotal;
+    float recursosTotales;
+
+    float tiempoDisponible;
+    float recursosDisponibles;
+
+    // Ingreso de datos
+    printf("  SISTEMA BASICO DE PRODUCCION \n");
+
+    printf("\nIngrese el nombre del producto: ");
+    scanf("%s", nombreProducto);
+
+    printf("Ingrese la cantidad demandada: ");
+    scanf("%d", &cantidadDemandada);
+
+    printf("Ingrese el tiempo de fabricacion por unidad: ");
+    scanf("%f", &tiempoFabricacion);
+
+    printf("Ingrese la cantidad de recursos necesarios por unidad: ");
+    scanf("%f", &recursosNecesarios);
+
+    // Procesos
+    tiempoTotal = cantidadDemandada * tiempoFabricacion;
+
+    recursosTotales = cantidadDemandada * recursosNecesarios;
+
+    // Recursos disponibles
+    printf("\nIngrese el tiempo disponible de produccion: ");
+    scanf("%f", &tiempoDisponible);
+
+    printf("Ingrese la cantidad de recursos disponibles: ");
+    scanf("%f", &recursosDisponibles);
+
+    // Salidas
+    printf("\n RESULTADOS  \n");
+
+    printf("Producto: %s\n", nombreProducto);
+
+    printf("Tiempo total requerido: %.2f\n", tiempoTotal);
+
+    printf("Recursos totales requeridos: %.2f\n", recursosTotales);
+
+    // Verificacion
+    if(tiempoTotal <= tiempoDisponible &&
+       recursosTotales <= recursosDisponibles) {
+
+        printf("\nLa fabrica SI puede cumplir con la demanda.\n");
+
+    } else {
+
+        printf("\nLa fabrica NO puede cumplir con la demanda.\n");
+    }
+
+    return 0;
+}
